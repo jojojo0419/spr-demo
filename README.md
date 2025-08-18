@@ -1,5 +1,4 @@
 # Spring Boot REST Service Demo
----
 
 A simple Spring Boot REST API demo.
 
@@ -54,8 +53,6 @@ public class HelloController {
 
 Spring guide: Building a RESTful Web Service
 Spring Boot Docs: https://docs.spring.io/spring-boot/
-
----
 
 
 
