@@ -50,10 +50,9 @@ public class HelloController {
 }
 ```
 
-docs: update README
-📚 References
-Spring guide: Building a RESTful Web Service
+### 📚 References
 
+Spring guide: Building a RESTful Web Service
 Spring Boot Docs: https://docs.spring.io/spring-boot/
 
 ---
