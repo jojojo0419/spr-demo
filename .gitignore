@@ -1,0 +1,23 @@
+# 빌드 산출물
+/target/
+/build/
+/bin/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# 로그 & 임시파일
+*.log
+*.lock
+/probe/
+
+# OS
+.DS_Store
+Thumbs.db
+
+/.gradle/
