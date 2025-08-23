@@ -4,7 +4,7 @@ A simple Spring Boot REST API demo.
 
 ## 🧰 Prerequisites
 
-* Java 17+ (recommended)  
+* Java 17 
 * Build tool: Gradle  
 
 ### 1) Run the application
